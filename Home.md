@@ -1,8 +1,7 @@
-# Mobilidade Sustentável No Campus
+# Tema B: Residência Universitária
+O objetivo deste projeto é conceber e desenvolver uma aplicação de software dedicada a aprimorar a experiencia dos estudantes que residem numa instituição de ensino superior. A aplicação será projetada para simplificar e otimizar a vida dos estudantes universitários que vivem numa residencia. Esta ferramenta terá como objetivo oferecer uma plataforma centralizada para melhorar a comunicação, acessibilidade e comodidade de todos os residentes.
 
-O objectivo do projecto é o desenvolvimento de uma aplicação de software, na qual concentrar-se nas actividades de análise de software e concepção de software. Para a demonstração, utilizaremos o sistema de software implementado para gerir a mobilidade eletrica (bicicletas) pela cidade para pessoas relacionadadas ao instituto.
-
-![mobilidade_eletrica](https://bitbucket.org/repo/X7zdMqk/images/505415080-mobilidade_eletrica.jpg)
+![](https://ipca.pt/wp-content/uploads/2022/07/b-cric-e1659108226625.jpg)
 
 Será composto por 7 sprints:
 
