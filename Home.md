@@ -5,7 +5,7 @@ O objetivo deste projeto é conceber e desenvolver uma aplicação de software d
 
 Será composto por 7 sprints:
 
-* Sprint01 — [Visão do Projeto](SP01.VisaoProjeto.md)
+* Sprint01 — [Visão do Projeto](https://github.com/JoaoMeira-23505/repo_M13/wiki/SP01.VisaoProjeto)
 
 * Sprint02 — [Definição do Negócio](SP02.DefinicaoNegocio.md)
 
